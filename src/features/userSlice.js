@@ -45,9 +45,6 @@ const userSlice = createSlice({
     loading: false,
     error: null,
   },
-
-  reducers: {},
-
   extraReducers: (builder) => {
     builder
       // GET Users
